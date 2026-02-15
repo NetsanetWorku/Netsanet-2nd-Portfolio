@@ -30,11 +30,25 @@ export const MobileMenu = ({ menuOpen, setMenuOpen }) => {
           About
         </a>
         <a 
+          href="#experience" 
+          onClick={handleLinkClick} 
+          className="text-2xl text-gray-300 hover:text-blue-500 transition-colors"
+        >
+          Experience
+        </a>
+        <a 
           href="#projects" 
           onClick={handleLinkClick} 
           className="text-2xl text-gray-300 hover:text-blue-500 transition-colors"
         >
           Projects
+        </a>
+        <a 
+          href="#gallery" 
+          onClick={handleLinkClick} 
+          className="text-2xl text-gray-300 hover:text-blue-500 transition-colors"
+        >
+          Gallery
         </a>
         <a 
           href="#contact" 

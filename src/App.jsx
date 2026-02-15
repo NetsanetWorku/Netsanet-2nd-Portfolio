@@ -4,7 +4,9 @@ import { LoadingScreen } from './components/LoadingScreen';
 import { Navbar } from './components/Navbar';
 import { Home } from './components/sections/Home';
 import { About } from './components/sections/About';
+import { Experience } from './components/sections/Experience';
 import { Projects } from './components/sections/Projects';
+import { Gallery } from './components/sections/Gallery';
 import { Contact } from './components/sections/Contact';  
 import { MobileMenu } from './components/MobileMenu';
 import "./index.css";
@@ -26,8 +28,10 @@ function App() {
         <RevealOnScroll />
         <Home />
         <About />
+        <Experience />
         <Language />
         <Projects />
+        <Gallery />
         <Contact />
         </div>
       
