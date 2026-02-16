@@ -21,7 +21,7 @@ export const Home = () => {
         </h1>
         <h2 className="text-xl md:text-2xl font-semibold text-green-500 mb-4">Full Stack Developer</h2>
         <p className="text-base md:text-lg text-white-400 mb-8 max-w-lg mx-auto" >
-          I'm a full stack developer who loves to build modern web applications. 
+          I'm a begginner web developer who loves to build modern web applications. 
           My goal is to buld solutions that offer both exceptional performance 
           and a delightful user exprience.
           </p>
